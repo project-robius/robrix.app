@@ -289,44 +289,64 @@ export const SIGNATURE: Feature[] = [
  */
 export const HIGHLIGHTS: Feature[] = [
   {
-    title: 'Auto appearance',
-    body: 'A new "Auto" setting follows your system\'s light or dark mode, and it is now the default.',
-    icon: 'tabler:moon',
+    title: 'System notifications',
+    body: 'New messages raise a native notification with Reply and Mark as Read buttons. Choose what triggers them per room: messages, mentions or keywords. They show while Robrix is running; mobile push is planned for the next release.',
+    icon: 'tabler:bell',
   },
   {
-    title: 'Rooms you left, clearly marked',
-    body: 'If you are kicked, banned or leave a room while it is open, Robrix shows why, with buttons to re-join or knock when allowed. You can still read it.',
-    icon: 'tabler:door-exit',
+    title: 'Full poll support',
+    body: 'Create and edit polls, vote, change your vote, and end the polls you started.',
+    icon: 'tabler:chart-bar',
   },
   {
-    title: 'Invites that explain themselves',
-    body: 'Invites rejected in another app or taken back by the sender now say so, instead of loading forever.',
-    icon: 'tabler:mail-opened',
+    title: 'Faster reactions, replies, edits',
+    body: 'Swipe left on a touchscreen or hover over a message on desktop to get the quick action bar.',
+    icon: 'tabler:click',
   },
   {
-    title: 'Failed edits keep your draft',
-    body: 'If an edit fails to send, your changed text is put back in the editor so you can retry it.',
-    icon: 'tabler:edit',
+    title: 'Haptics that mean something',
+    body: 'Vibration on long presses, swipes and other actions that actually do something, now on both iOS and Android.',
+    icon: 'tabler:device-mobile-vibration',
   },
   {
-    title: 'Only what you can do',
-    body: 'In rooms where you cannot send messages, Reply, Edit and reactions are hidden, and trying to react says why it is not allowed.',
-    icon: 'tabler:lock',
+    title: 'Downloads, ready to open',
+    body: 'Files go straight into your Downloads folder and open instantly from the timeline.',
+    icon: 'tabler:download',
   },
   {
-    title: 'Unnamed rooms get an alias',
-    body: 'Rooms and spaces with no name show their alias instead of a bare room ID.',
-    icon: 'tabler:hash',
+    title: 'Full read receipts',
+    body: 'Click the little row of avatars next to a message to see everyone who has read it.',
+    icon: 'tabler:checks',
   },
   {
-    title: 'A rooms list that never goes empty',
-    body: 'The rooms list no longer shows as empty when the Matrix sync service resets unexpectedly.',
-    icon: 'tabler:list-details',
+    title: 'Every device and session',
+    body: 'A user\'s profile pane lists all of their devices and sessions, and which ones are verified.',
+    icon: 'tabler:devices',
   },
   {
-    title: 'Long messages stay in bounds',
-    body: 'A very long message can no longer push the bottom of the text input off the screen.',
-    icon: 'tabler:text-wrap',
+    title: 'Double-tap, your way',
+    body: 'New settings choose what a double-tap does on a message: quick react, or reply and edit.',
+    icon: 'tabler:hand-click',
+  },
+  {
+    title: 'Hide images and avatars',
+    body: 'New settings hide images and avatars in public rooms, in invites or everywhere.',
+    icon: 'tabler:photo-off',
+  },
+  {
+    title: 'Better contrast, new icons',
+    body: 'Stronger contrast in both light and dark themes, and a revamped icon set.',
+    icon: 'tabler:contrast',
+  },
+  {
+    title: 'More accurate unread counts',
+    body: 'The Matrix SDK\'s auto back pagination is on, for more accurate unread counts and room previews.',
+    icon: 'tabler:numbers',
+  },
+  {
+    title: 'A calmer jump-to-bottom',
+    body: 'The button now appears less often.',
+    icon: 'tabler:arrow-bar-down',
   },
 ];
 
@@ -403,7 +423,7 @@ export const FEATURES: Feature[] = [
   },
   {
     title: 'Files and media',
-    body: 'Upload, download and share attachments, including encrypted media, with captions. Animated GIFs, WebP, APNG and stickers play in the timeline. A redesigned image viewer puts metadata and controls in floating overlays, with pinch-to-zoom.',
+    body: 'Upload, download and share attachments, including encrypted media, with captions. Downloads go straight into your Downloads folder and open from the timeline. Animated GIFs, WebP, APNG and stickers play in the timeline. A redesigned image viewer puts metadata and controls in floating overlays, with pinch-to-zoom.',
     icon: 'tabler:paperclip',
   },
   {
@@ -413,7 +433,7 @@ export const FEATURES: Feature[] = [
   },
   {
     title: 'Read receipts you control',
-    body: 'Send them publicly or privately, mark a room read on scroll or by hand, or hide receipts altogether. Unread badges stay in sync across every category in the rooms list.',
+    body: 'Send them publicly or privately, mark a room read on scroll or by hand, or hide receipts altogether. Click the avatars beside a message to see its full read receipts. Unread badges stay in sync across every category in the rooms list.',
     icon: 'tabler:eye-check',
   },
   {
@@ -450,6 +470,36 @@ export const FEATURES: Feature[] = [
     title: 'Faster on Linux and Android',
     body: 'On Wayland, Robrix renders with Vulkan when a hardware driver is available and falls back to OpenGL ES when not. Screens open faster the first time, especially on Android.',
     icon: 'tabler:bolt',
+  },
+  {
+    title: 'Notifications that follow your rules',
+    body: 'Native system notifications for new messages, with Reply and Mark as Read buttons. Pick which messages, mentions or keywords notify you, room by room. They show while Robrix is running; mobile push notifications are planned.',
+    icon: 'tabler:bell-ringing',
+  },
+  {
+    title: 'Polls',
+    body: 'Create and edit polls, vote, change your vote, and end the polls you started. Poll edits update the room preview correctly.',
+    icon: 'tabler:chart-bar',
+  },
+  {
+    title: 'Quick message actions',
+    body: 'Hover over a message on desktop, or swipe left on a touchscreen, for reply, edit and react. Double-tap does what you choose: quick react, or reply and edit.',
+    icon: 'tabler:click',
+  },
+  {
+    title: 'Devices and sessions',
+    body: 'A user\'s profile pane lists every device and session they use, and which of them are verified.',
+    icon: 'tabler:devices',
+  },
+  {
+    title: 'Hide images and avatars',
+    body: 'Settings to hide images and avatars in public rooms, in invites, or everywhere.',
+    icon: 'tabler:photo-off',
+  },
+  {
+    title: 'Feedback you can feel',
+    body: 'Haptic feedback on long presses, swipes and other actions that do something, on both iOS and Android. Long presses that do nothing no longer vibrate on Android.',
+    icon: 'tabler:device-mobile-vibration',
   },
 ];
 
