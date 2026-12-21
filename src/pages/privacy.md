@@ -10,7 +10,7 @@ Robrix is an open-source [Matrix](https://matrix.org) chat client developed by [
 
 ## The short version
 
-Robrix doesn't collect anything about you. We don't store or maintain accounts, and we can't see your messages. There's no analytics, telemetry, or third-party trackers. The only server we run for Robrix is a push gateway, which passes notifications from your homeserver on to your device: it learns which room and message each notification is about, but never what the message says or who sent it, and it doesn't keep them (see [Push notifications](#push-notifications)).
+Robrix doesn't collect anything about you. We don't store or maintain accounts, and we can't see your messages. There's no analytics, telemetry, or third-party trackers. The only service we run is a hosted gateway for push notifications, which forwards notifications from your homeserver to your device: it learns which room and message each notification is about, but never what the message says or who sent it, and it doesn't keep them at all, ever (see [Push notifications](#push-notifications)).
 
 ## How a Matrix client works
 
@@ -55,11 +55,11 @@ All of this lives on your device, and only on your device. It isn't sent to us (
 This data is stored inside Robrix's own application directory and relies on OS-level protections for app data and credentials. On Apple devices, that directory is shared only with Robrix's own notification extension, the part of Robrix that fetches and decrypts a message when a push notification about it arrives. Robrix does not upload, sync, or back up any of it on your behalf. Anyone with physical access to an unlocked device can read it, so we recommend using device-level encryption and a screen lock if you consider any of your Matrix content to be of sensitive nature.
 The one exception is key backup, which you choose to turn on in Robrix's settings: your encryption keys are then encrypted on your device and stored on your homeserver, where only your recovery key can unlock them.
 
-Some settings belong to your Matrix account rather than to the app, so they're stored on your homeserver along with the rest of your account: your notification rules and keywords, which media to fetch and show automatically, whether to hide avatars in invites, the users you've blocked, and, unless you turn off **Sync recent emoji across devices**, the emoji you've used recently.
+Some settings belong to your Matrix account rather than to the app, so they're stored on your homeserver along with the rest of your account: your notification rules and keywords, which media to fetch and show automatically, whether to hide avatars in invites, the users you've blocked, and (optionally) the emoji you've used recently.
 
 Logging out of Robrix clears most of this on most platforms, and uninstalling the app will typically remove the rest or at least prompt you whether you want to keep or delete that app data.
 
-Files you download are kept separately: Robrix saves them in your Downloads folder (on iOS, the Downloads folder inside Robrix's folder in the Files app). They stay there after you log out, and except on iOS, even after you uninstall Robrix, until you delete them yourself.
+Files and media you download are kept separately: Robrix saves them in your Downloads folder (on iOS, the Downloads folder inside Robrix's folder in the Files app). They stay there after you log out, and except on iOS, even after you uninstall Robrix, until you delete them yourself.
 
 ## Notifications
 
@@ -72,11 +72,11 @@ Push notifications let Robrix notify you even when it isn't running. When notifi
 Here's what each party involved can see:
 
 - **Your homeserver** stores the registration (called a "pusher"): your push token, the gateway's address, your session's name, and the app's name. Robrix deletes it when you turn off notifications or log out.
-- **The push gateway** receives just the IDs of the room and the message, your unread count, and your push token (plus the keys it needs to deliver the push), never the message's text or its sender, because Robrix asks your homeserver to send pushes in the "event ID only" format. Robrix uses a gateway that the GOSIM Foundation runs on Cloudflare. It passes each push on right away, without storing it. The only records it leaves are logs, which are deleted after at most 7 days: the gateway logs pushes that fail, along with the app's ID and the last 6 characters of the push token, and Cloudflare logs every request, including the IP address that sent it (your homeserver's, or for a test push, your device's). Cloudflare handles that data under [its own privacy policy](https://www.cloudflare.com/privacypolicy/).
+- **The push gateway** receives just the IDs of the room and the message, your unread count, and your push token (plus the keys it needs to deliver the push), never the message's text or its sender, because Robrix asks your homeserver to send pushes in the "event ID only" format. Robrix uses a free gateway operated by the GOSIM Foundation that is hosted and run on Cloudflare. It forwards each push on to Robrix right away without storing it. The host may optionally record logs about failures, but those are deleted after 7 days at most. Cloudflare may log every request, including the IP address that sent it (your homeserver's, or for a test push, your device's), which is out of Robrix's control and subject to [Cloudflare's own privacy policy](https://www.cloudflare.com/privacypolicy/).
 - **The push service** that delivers pushes to your device depends on your platform:
-  - On iPhone, iPad, and Mac, that's Apple's Push Notification service. Apple sees when each push is sent, your push token, the IDs of the room and the message, and a random key that tells Robrix which of your accounts a push is for, without revealing the account itself.
+  - On iPhone, iPad, and macOS, that's Apple's Push Notification service. Apple sees when each push is sent, your push token, the IDs of the room and the message, and a random key that tells Robrix which of your accounts a push is for, without revealing the account itself.
   - On Android with Google Play services, that's Google's Firebase Cloud Messaging. The gateway encrypts each push so that only Robrix on your device can read it: Google only sees when a push is sent to your device, and how big it is.
-  - With UnifiedPush, which Robrix uses on Linux, and on Android if you've installed a UnifiedPush distributor app like ntfy, that's your distributor and its server. Your homeserver then sends pushes to that server's own push gateway if it has one, or else to UnifiedPush's public gateway (`matrix.gateway.unifiedpush.org`), instead of to ours. Either way, they receive what our gateway otherwise would, under their own privacy policies.
+  - With UnifiedPush, which Robrix uses on Linux, and on Android if you've installed a UnifiedPush distributor app like `ntfy`, that's your distributor and its server. Your homeserver then sends pushes to that server's own push gateway if it has one, or else to UnifiedPush's public gateway (`matrix.gateway.unifiedpush.org`), instead of to ours. Either way, they receive what our gateway otherwise would, under their own privacy policies.
 
 To check that pushes reach your device, Robrix sends a test push from your device straight to the push gateway after it sets up push notifications, and whenever you tap **Send Test Notification** in its settings. A test push carries your push token, but otherwise only made-up IDs.
 
