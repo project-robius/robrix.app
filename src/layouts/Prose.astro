@@ -114,10 +114,20 @@ const { frontmatter } = Astro.props;
   }
 
   /* Tailwind's preflight strips list markers; a policy's lists need them back */
-  .prose :global(ul) {
+  .prose :global(ul),
+  .prose :global(ol) {
     list-style: disc outside;
     margin: 0 0 1.5rem;
     padding-left: 1.25rem;
+  }
+
+  .prose :global(ol) {
+    list-style-type: decimal;
+  }
+
+  .prose :global(li > ul),
+  .prose :global(li > ol) {
+    margin: 0.625rem 0 0;
   }
 
   .prose :global(li) {

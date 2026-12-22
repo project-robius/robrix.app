@@ -118,7 +118,7 @@ Robrix isn't directed at children, and we don't intentionally collect anyone's d
 
 Privacy laws like the GDPR and CCPA give you rights over personal data — to access it, correct it, delete it, port it, and object to its processing. Robrix doesn't hold your data, and our push gateway keeps nothing but the logs described [above](#push-notifications), which are deleted within 7 days, so there is nothing on our side to access, correct, or delete. To stop your notifications from going through our push gateway, turn off notifications in Robrix or log out. To exercise those rights over your messages and account, please contact the administrator of the homeserver you signed into.
 
-If you want to deactivate or delete a Matrix account, that must also be done through your homeserver, not through Robrix.
+To delete your Matrix account, choose **Delete Account** under **Account** in Robrix's settings, or follow [these steps](/delete-account). Your homeserver holds your account, so Robrix either forwards your request to it or opens its website, where you can delete your account yourself.
 
 ### Who is the data controller?
 
