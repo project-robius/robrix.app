@@ -297,8 +297,8 @@ export const SIGNATURE: Feature[] = [
  */
 export const HIGHLIGHTS: Feature[] = [
   {
-    title: 'System notifications',
-    body: 'New messages raise a native notification with Reply and Mark as Read buttons. Choose what triggers them per room: messages, mentions or keywords. They show while Robrix is running; mobile push is planned for the next release.',
+    title: 'Push notifications',
+    body: 'New messages reach you even while Robrix is closed: on iOS, Android, and macOS, and on Linux if you use UnifiedPush. Choose Off, Silent, or Sound for each kind of notification.',
     icon: 'tabler:bell',
   },
   {
@@ -481,7 +481,7 @@ export const FEATURES: Feature[] = [
   },
   {
     title: 'Notifications that follow your rules',
-    body: 'Native system notifications for new messages, with Reply and Mark as Read buttons. Pick which messages, mentions or keywords notify you, room by room. They show while Robrix is running; mobile push notifications are planned.',
+    body: 'Native system notifications for new messages, with Reply and Mark as Read buttons. Pick which messages, mentions, or keywords notify you, room by room. They arrive even while Robrix is closed on iOS, Android, and macOS, and on Linux if you use UnifiedPush. On Windows, Robrix has to be running.',
     icon: 'tabler:bell-ringing',
   },
   {
