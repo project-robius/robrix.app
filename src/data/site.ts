@@ -58,6 +58,10 @@ const download = (file: string) => {
 /* Arch package versions omit the prerelease hyphen. */
 const archVersion = RELEASE.version.replace('-', '');
 
+/* Once Robrix is on Google Play, a release has a single APK for aarch64 and armv7, signed by Google Play. */
+const googlePlayApk = `Robrix-${RELEASE.version}-android.apk`;
+const hasGooglePlayApk = release.assets.some((asset) => asset.name === googlePlayApk);
+
 export type DownloadFile = {
   label: string;
   detail: string;
@@ -196,21 +200,25 @@ export const PLATFORMS: Platform[] = [
     icon: 'tabler:brand-android',
     detect: ['android'],
     status: 'stable',
-    note: 'Since 1.0.0-beta.1 the package ID is rs.robius.robrix, so this installs alongside an old 1.0.0-alpha.2 build rather than over it — uninstall that one once you are happy.',
+    note: hasGooglePlayApk
+      ? 'This APK has the same signature as Robrix on Google Play, so either one can update the other. Older APKs, with aarch64 or armv7 in their name, had a different one: uninstall those first. That deletes the encryption keys on your device, so make sure you have your recovery key or another session.'
+      : 'Since 1.0.0-beta.1 the package ID is rs.robius.robrix, so this installs alongside an old 1.0.0-alpha.2 build rather than over it — uninstall that one once you are happy.',
     install: ['Sideload the APK — you will need to allow installing from unknown sources.'],
-    files: [
-      {
-        label: 'APK',
-        detail: 'aarch64',
-        ...download(`Robrix-${RELEASE.version}-android-aarch64.apk`),
-        primary: true,
-      },
-      {
-        label: 'APK',
-        detail: 'armv7 · 32-bit devices',
-        ...download(`Robrix-${RELEASE.version}-android-armv7.apk`),
-      },
-    ],
+    files: hasGooglePlayApk
+      ? [{ label: 'APK', detail: 'aarch64 and armv7', ...download(googlePlayApk), primary: true }]
+      : [
+          {
+            label: 'APK',
+            detail: 'aarch64',
+            ...download(`Robrix-${RELEASE.version}-android-aarch64.apk`),
+            primary: true,
+          },
+          {
+            label: 'APK',
+            detail: 'armv7 · 32-bit devices',
+            ...download(`Robrix-${RELEASE.version}-android-armv7.apk`),
+          },
+        ],
   },
 ];
 
