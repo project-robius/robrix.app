@@ -297,64 +297,64 @@ export const SIGNATURE: Feature[] = [
  */
 export const HIGHLIGHTS: Feature[] = [
   {
-    title: 'System notifications',
-    body: 'New messages raise a native notification with Reply and Mark as Read buttons. Choose what triggers them per room: messages, mentions or keywords. They show while Robrix is running; mobile push is planned for the next release.',
+    title: 'Push notifications',
+    body: 'Robrix now tells you about new messages even when it is not running, especially useful on Android and iOS. Push servers cannot see your messages: Robrix fetches and decrypts them on your device.',
+    icon: 'tabler:bell-ringing',
+  },
+  {
+    title: 'Notification settings',
+    body: 'Choose Off, Silent or Sound for DMs, mentions, keywords, invites and more.',
     icon: 'tabler:bell',
   },
   {
-    title: 'Full poll support',
-    body: 'Create and edit polls, vote, change your vote, and end the polls you started.',
-    icon: 'tabler:chart-bar',
+    title: 'A new Settings screen',
+    body: 'Redesigned with a sidebar and full search.',
+    icon: 'tabler:settings',
   },
   {
-    title: 'Faster reactions, replies, edits',
-    body: 'Swipe left on a touchscreen or hover over a message on desktop to get the quick action bar.',
-    icon: 'tabler:click',
+    title: 'A full offline mode',
+    body: 'Send, react, vote, pin, edit, favorite and mark rooms as read while offline, and undo them too. Everything goes out when you reconnect.',
+    icon: 'tabler:cloud-off',
   },
   {
-    title: 'Haptics that mean something',
-    body: 'Vibration on long presses, swipes and other actions that actually do something, now on both iOS and Android.',
-    icon: 'tabler:device-mobile-vibration',
+    title: 'Jump to what you missed',
+    body: "New buttons take you to a room's first unread message or mention.",
+    icon: 'tabler:arrow-bar-to-up',
   },
   {
-    title: 'Downloads, ready to open',
-    body: 'Files go straight into your Downloads folder and open instantly from the timeline.',
-    icon: 'tabler:download',
+    title: 'A rotating room info strip',
+    body: 'At the bottom of the timeline, it shows who is typing, who is around, and other room facts.',
+    icon: 'tabler:info-circle',
   },
   {
-    title: 'Full read receipts',
-    body: 'Click the little row of avatars next to a message to see everyone who has read it.',
-    icon: 'tabler:checks',
+    title: 'Your messages on the right',
+    body: 'A new timeline layout option shows your own messages on the right side. A speech bubble layout is coming soon.',
+    icon: 'tabler:layout-align-right',
   },
   {
-    title: 'Every device and session',
-    body: 'A user\'s profile pane lists all of their devices and sessions, and which ones are verified.',
-    icon: 'tabler:devices',
+    title: 'Edit history',
+    body: 'Click a message\'s "edited" label to see its full edit history.',
+    icon: 'tabler:history',
   },
   {
-    title: 'Double-tap, your way',
-    body: 'New settings choose what a double-tap does on a message: quick react, or reply and edit.',
-    icon: 'tabler:hand-click',
+    title: 'Deep links',
+    body: 'matrix:, matrix.to and robrix: links open directly in Robrix. Room addresses and user IDs in messages are clickable, even as plain text.',
+    icon: 'tabler:link',
   },
   {
-    title: 'Hide images and avatars',
-    body: 'New settings hide images and avatars in public rooms, in invites or everywhere.',
-    icon: 'tabler:photo-off',
+    title: 'Better video and photo previews',
+    body: 'Sending videos and photos now generates a better preview, and it is faster.',
+    icon: 'tabler:video',
   },
   {
-    title: 'Better contrast, new icons',
-    body: 'Stronger contrast in both light and dark themes, and a revamped icon set.',
-    icon: 'tabler:contrast',
+    title: 'Keywords highlighted',
+    body: "Keywords that notified you are highlighted in the message. Click or tap a sender's name to mention them.",
+    icon: 'tabler:highlight',
   },
   {
-    title: 'More accurate unread counts',
-    body: 'The Matrix SDK\'s auto back pagination is on, for more accurate unread counts and room previews.',
-    icon: 'tabler:numbers',
-  },
-  {
-    title: 'A calmer jump-to-bottom',
-    body: 'The button now appears less often.',
-    icon: 'tabler:arrow-bar-down',
+    title: 'Verify with a recovery key',
+    body: 'A new button verifies your device with a recovery key.',
+    icon: 'tabler:key',
   },
 ];
 
@@ -381,7 +381,7 @@ export const FEATURES: Feature[] = [
   },
   {
     title: 'Matrix links open in Robrix',
-    body: 'Open links to rooms, messages, threads and spaces directly in the app, so you can follow a conversation without leaving Robrix.',
+    body: 'matrix:, matrix.to and robrix: links open directly in Robrix, so you can follow a conversation without leaving the app. Room addresses and user IDs in messages are clickable, even as plain text.',
     icon: 'tabler:link',
   },
   {
@@ -391,7 +391,7 @@ export const FEATURES: Feature[] = [
   },
   {
     title: 'Key backup and recovery',
-    body: 'Back up your encryption keys with a recovery key and restore them on a new device. Robrix reminds you at launch if you have no backup yet, so your history is not lost.',
+    body: 'Back up your encryption keys with a recovery key and restore them on a new device. Robrix reminds you at launch if you have no backup yet, so your history is not lost. A button verifies a new device with your recovery key.',
     icon: 'tabler:key',
   },
   {
@@ -436,7 +436,7 @@ export const FEATURES: Feature[] = [
   },
   {
     title: 'Works offline',
-    body: 'A persistent event cache means your history is there before the network is. Write while you are disconnected and the send queue posts it for you when you come back.',
+    body: 'A persistent event cache means your history is there before the network is. While you are offline you can send, react, vote, pin, edit, favorite and mark rooms as read, and undo all of those too. Everything goes out when you reconnect.',
     icon: 'tabler:cloud-off',
   },
   {
@@ -481,7 +481,7 @@ export const FEATURES: Feature[] = [
   },
   {
     title: 'Notifications that follow your rules',
-    body: 'Native system notifications for new messages, with Reply and Mark as Read buttons. Pick which messages, mentions or keywords notify you, room by room. They show while Robrix is running; mobile push notifications are planned.',
+    body: 'Push notifications reach you even when Robrix is not running, especially useful on Android and iOS. Push servers cannot see your messages: Robrix fetches and decrypts them on your device. Choose Off, Silent or Sound for DMs, mentions, keywords and invites, and use the Reply and Mark as Read buttons on desktop notifications.',
     icon: 'tabler:bell-ringing',
   },
   {
@@ -509,6 +509,36 @@ export const FEATURES: Feature[] = [
     body: 'Haptic feedback on long presses, swipes and other actions that do something, on both iOS and Android. Long presses that do nothing no longer vibrate on Android.',
     icon: 'tabler:device-mobile-vibration',
   },
+  {
+    title: 'A Settings screen with search',
+    body: 'A redesigned Settings screen with a sidebar and full search, so you can find any option by name.',
+    icon: 'tabler:settings',
+  },
+  {
+    title: 'Jump to unread',
+    body: "Buttons take you to a room's first unread message or mention, and Robrix marks messages as read once you lift your finger while scrolling.",
+    icon: 'tabler:arrow-bar-to-up',
+  },
+  {
+    title: 'Room info at a glance',
+    body: 'A rotating strip at the bottom of the timeline shows who is typing, who is around, and other room facts.',
+    icon: 'tabler:info-circle',
+  },
+  {
+    title: 'Edit history',
+    body: 'Click a message\'s "edited" label to see every earlier version. Messages edited several times always show the latest edit.',
+    icon: 'tabler:history',
+  },
+  {
+    title: 'Your messages on the right',
+    body: 'An optional timeline layout puts your own messages on the right side. A speech bubble layout is coming soon.',
+    icon: 'tabler:layout-align-right',
+  },
+  {
+    title: 'Account and room safeguards',
+    body: 'Confirm twice before leaving a room or space you moderate or admin, and delete your account from Settings if you need to.',
+    icon: 'tabler:shield-check',
+  },
 ];
 
 export type RoadmapItem = { label: string; issue?: number };
@@ -520,12 +550,14 @@ export type RoadmapItem = { label: string; issue?: number };
  * — the rest are planned but untracked, and the absence is worth showing.
  * Animated images and GIFs are shipped; audio/video message support is still
  * unfinished. Keep that distinction when reviewing future releases.
+ * The README dropped its tracker after beta.8, so this list now reflects the last
+ * published tracker (with the room settings/info screen, marked done upstream
+ * on 2026-12-18, removed). Re-confirm it when a new source appears.
  */
 export const ROADMAP: RoadmapItem[] = [
   { label: 'Audio and video message events', issue: 120 },
   { label: 'Search messages within a room', issue: 122 },
   { label: 'Room browser and public room search' },
-  { label: 'Room settings and info screen' },
 ];
 
 export const STACK = [
