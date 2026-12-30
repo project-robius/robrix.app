@@ -66,7 +66,10 @@ complete filename/size inventory; avoid checking each large binary individually.
 2. Compare `ROADMAP` with the tagged README's unchecked feature tracker, preserving
    priority order. Check release notes when the tracker lags. Remove only the
    shipped part of an item: animated GIFs shipped in beta.3, while audio/video
-   messages remain unfinished.
+   messages remain unfinished. The README dropped its feature tracker after beta.8
+   (the room settings/info screen was marked done on 2026-12-18, just before), so
+   `ROADMAP` is now the last published tracker minus that item. If the tracker
+   returns, or the Robrix team publishes a roadmap elsewhere, mirror that instead.
 3. Compare the full asset inventory with `PLATFORMS`. Update filename templates,
    architectures, distro versions, or download columns if packaging changes.
    Missing assets must be resolved explicitly; never substitute an older binary.

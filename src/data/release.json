@@ -1,87 +1,87 @@
 {
-  "tag": "v1.0.0-beta.8",
-  "publishedAt": "2026-12-17T00:38:37Z",
-  "url": "https://github.com/project-robius/robrix/releases/tag/v1.0.0-beta.8",
+  "tag": "v1.0.0-beta.9",
+  "publishedAt": "2026-12-30T07:00:30Z",
+  "url": "https://github.com/project-robius/robrix/releases/tag/v1.0.0-beta.9",
   "assets": [
     {
-      "name": "Robrix-1.0.0-beta.8-android-aarch64.apk",
-      "size": 67336886,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/Robrix-1.0.0-beta.8-android-aarch64.apk"
+      "name": "Robrix-1.0.0-beta.9-android-aarch64.apk",
+      "size": 70065553,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/Robrix-1.0.0-beta.9-android-aarch64.apk"
     },
     {
-      "name": "Robrix-1.0.0-beta.8-android-armv7.apk",
-      "size": 65460920,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/Robrix-1.0.0-beta.8-android-armv7.apk"
+      "name": "Robrix-1.0.0-beta.9-android-armv7.apk",
+      "size": 67014035,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/Robrix-1.0.0-beta.9-android-armv7.apk"
     },
     {
-      "name": "Robrix_1.0.0-beta.8_aarch64.dmg",
-      "size": 77600345,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/Robrix_1.0.0-beta.8_aarch64.dmg"
+      "name": "Robrix_1.0.0-beta.9_aarch64.dmg",
+      "size": 104541457,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/Robrix_1.0.0-beta.9_aarch64.dmg"
     },
     {
-      "name": "Robrix_1.0.0-beta.8_x64.dmg",
-      "size": 81151036,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/Robrix_1.0.0-beta.8_x64.dmg"
+      "name": "Robrix_1.0.0-beta.9_x64.dmg",
+      "size": 110297430,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/Robrix_1.0.0-beta.9_x64.dmg"
     },
     {
-      "name": "robrix-1.0.0-beta.8-aarch64.AppImage",
-      "size": 77117960,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix-1.0.0-beta.8-aarch64.AppImage"
+      "name": "robrix-1.0.0-beta.9-aarch64.AppImage",
+      "size": 81304072,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix-1.0.0-beta.9-aarch64.AppImage"
     },
     {
-      "name": "robrix-1.0.0-beta.8-ios-aarch64.ipa",
-      "size": 66656053,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix-1.0.0-beta.8-ios-aarch64.ipa"
+      "name": "robrix-1.0.0-beta.9-ios-aarch64.ipa",
+      "size": 85308978,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix-1.0.0-beta.9-ios-aarch64.ipa"
     },
     {
-      "name": "robrix-1.0.0-beta.8-ubuntu-22.04-arm-aarch64.deb",
-      "size": 77470644,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix-1.0.0-beta.8-ubuntu-22.04-arm-aarch64.deb"
+      "name": "robrix-1.0.0-beta.9-ubuntu-22.04-arm-aarch64.deb",
+      "size": 82090272,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix-1.0.0-beta.9-ubuntu-22.04-arm-aarch64.deb"
     },
     {
-      "name": "robrix-1.0.0-beta.8-ubuntu-22.04-x86_64.deb",
-      "size": 80293980,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix-1.0.0-beta.8-ubuntu-22.04-x86_64.deb"
+      "name": "robrix-1.0.0-beta.9-ubuntu-22.04-x86_64.deb",
+      "size": 84745740,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix-1.0.0-beta.9-ubuntu-22.04-x86_64.deb"
     },
     {
-      "name": "robrix-1.0.0-beta.8-ubuntu-24.04-arm-aarch64.deb",
-      "size": 77486688,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix-1.0.0-beta.8-ubuntu-24.04-arm-aarch64.deb"
+      "name": "robrix-1.0.0-beta.9-ubuntu-24.04-arm-aarch64.deb",
+      "size": 82105222,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix-1.0.0-beta.9-ubuntu-24.04-arm-aarch64.deb"
     },
     {
-      "name": "robrix-1.0.0-beta.8-ubuntu-24.04-x86_64.deb",
-      "size": 80319312,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix-1.0.0-beta.8-ubuntu-24.04-x86_64.deb"
+      "name": "robrix-1.0.0-beta.9-ubuntu-24.04-x86_64.deb",
+      "size": 84769010,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix-1.0.0-beta.9-ubuntu-24.04-x86_64.deb"
     },
     {
-      "name": "robrix-1.0.0-beta.8-windows-x86_64.exe",
-      "size": 59715716,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix-1.0.0-beta.8-windows-x86_64.exe"
+      "name": "robrix-1.0.0-beta.9-windows-x86_64.exe",
+      "size": 62370994,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix-1.0.0-beta.9-windows-x86_64.exe"
     },
     {
-      "name": "robrix-1.0.0-beta.8-x86_64.AppImage",
-      "size": 79845880,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix-1.0.0-beta.8-x86_64.AppImage"
+      "name": "robrix-1.0.0-beta.9-x86_64.AppImage",
+      "size": 83819000,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix-1.0.0-beta.9-x86_64.AppImage"
     },
     {
-      "name": "robrix-1.0.0beta.8-1-aarch64.pkg.tar.zst",
-      "size": 73922313,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix-1.0.0beta.8-1-aarch64.pkg.tar.zst"
+      "name": "robrix-1.0.0beta.9-1-aarch64.pkg.tar.zst",
+      "size": 78178532,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix-1.0.0beta.9-1-aarch64.pkg.tar.zst"
     },
     {
-      "name": "robrix-1.0.0beta.8-1-x86_64.pkg.tar.zst",
-      "size": 76019020,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix-1.0.0beta.8-1-x86_64.pkg.tar.zst"
+      "name": "robrix-1.0.0beta.9-1-x86_64.pkg.tar.zst",
+      "size": 80154271,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix-1.0.0beta.9-1-x86_64.pkg.tar.zst"
     },
     {
-      "name": "robrix_1.0.0-beta.8_aarch64.tar.gz",
-      "size": 77465544,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix_1.0.0-beta.8_aarch64.tar.gz"
+      "name": "robrix_1.0.0-beta.9_aarch64.tar.gz",
+      "size": 82084912,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix_1.0.0-beta.9_aarch64.tar.gz"
     },
     {
-      "name": "robrix_1.0.0-beta.8_x86_64.tar.gz",
-      "size": 80288125,
-      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix_1.0.0-beta.8_x86_64.tar.gz"
+      "name": "robrix_1.0.0-beta.9_x86_64.tar.gz",
+      "size": 84740395,
+      "url": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix_1.0.0-beta.9_x86_64.tar.gz"
     }
   ]
 }
